@@ -1,4 +1,4 @@
-from datetime import datetime,timezone
+﻿from datetime import datetime,timezone
 from io import BytesIO
 import os
 import requests
@@ -33,7 +33,7 @@ def health():
     try:
         db().command('ping')
     except Exception as exc:
-        raise HTTPException(503,f'No hay conexión a MongoDB: {type(exc).__name__}') from exc
+        raise HTTPException(503,f'No hay conexiÃ³n a MongoDB: {type(exc).__name__}') from exc
     return {'estado':'ok','base':'UniversidadNovaRAG'}
 
 @app.post('/search')
@@ -46,7 +46,7 @@ def search(body:SearchInput):
         else:raise HTTPException(400,'modo no soportado')
         return {'modo':body.modo,'total':len(records),'resultados':jsonify(records)}
     except HTTPException:raise
-    except Exception as exc:raise HTTPException(503,f'Búsqueda no disponible: {type(exc).__name__}: {str(exc)[:200]}') from exc
+    except Exception as exc:raise HTTPException(503,f'BÃºsqueda no disponible: {type(exc).__name__}: {str(exc)[:200]}') from exc
 
 @app.post('/images/search')
 async def search_uploaded_image(archivo:UploadFile=File(...),k:int=5):
@@ -63,16 +63,16 @@ async def search_uploaded_image(archivo:UploadFile=File(...),k:int=5):
 def rag(body:RagInput):
     if body.modo!='vectorial':raise HTTPException(400,'Para /rag use modo vectorial')
     try:chunks=vector_chunks(body.pregunta,body.k,body.estrategia_chunking,body.idioma)
-    except Exception as exc:raise HTTPException(503,f'Error de recuperación: {type(exc).__name__}') from exc
+    except Exception as exc:raise HTTPException(503,f'Error de recuperaciÃ³n: {type(exc).__name__}') from exc
     contexto='\n'.join(f'[{i+1}] {c.get("chunk_texto", "")}' for i,c in enumerate(chunks))
     respuesta='No hay documentos recuperados para responder.' if not chunks else ' '.join(c['chunk_texto'][:300] for c in chunks[:2])
     modelo='extractivo_sin_llm'
     # Ollama es opcional y corre en el equipo del usuario; nunca inventamos una respuesta de LLM.
     url=os.getenv('OLLAMA_URL','').strip()
     if chunks and url:
-        
+
         prompt_sistema = """
-                        Eres el asistente académico de Universidad Nova,
+                        Eres el asistente acadÃ©mico de Universidad Nova,
                         una universidad ficticia utilizada en un proyecto RAG.
 
                         REGLAS:
@@ -80,14 +80,14 @@ def rag(body:RagInput):
                         2. Las expresiones "universidad ficticia" y
                         "universidad del prototipo" se refieren a Universidad Nova
                         dentro de esta base de conocimiento.
-                        3. Responde en español, de forma clara y organizada.
-                        4. Utiliza exclusivamente la información del contexto.
+                        3. Responde en espaÃ±ol, de forma clara y organizada.
+                        4. Utiliza exclusivamente la informaciÃ³n del contexto.
                         5. No inventes requisitos, fechas, costos ni reglamentos.
                         6. Prioriza los fragmentos que respondan directamente
                         a la pregunta, aunque no tengan el mayor puntaje.
-                        7. Incluye referencias [1], [2], etc., según corresponda.
-                        8. Si la información es insuficiente, explica qué falta.
-                        9. No afirmes que careces de información si los fragmentos
+                        7. Incluye referencias [1], [2], etc., segÃºn corresponda.
+                        8. Si la informaciÃ³n es insuficiente, explica quÃ© falta.
+                        9. No afirmes que careces de informaciÃ³n si los fragmentos
                         recuperados contienen una respuesta verificable.
                         """
 
@@ -111,7 +111,7 @@ def rag(body:RagInput):
         except Exception as exc:raise HTTPException(503,f'LLM local no disponible: {type(exc).__name__}') from exc
     if body.usuario_id:
         try: user_oid=ObjectId(body.usuario_id)
-        except Exception as exc:raise HTTPException(400,'usuario_id inválido') from exc
+        except Exception as exc:raise HTTPException(400,'usuario_id invÃ¡lido') from exc
         if not db().usuarios.find_one({'_id':user_oid}):raise HTTPException(404,'usuario_id no existe')
         db().consultas.insert_one({'usuario_id':user_oid,'fecha':datetime.now(timezone.utc),'pregunta':body.pregunta,
             'estrategia_busqueda':'vectorial','chunks_recuperados':[x['_id'] for x in chunks],
@@ -124,7 +124,7 @@ def rag(body:RagInput):
 @app.get('/usuarios/{usuario_id}/consultas')
 def history(usuario_id:str):
     try: oid=ObjectId(usuario_id)
-    except Exception as exc:raise HTTPException(400,'ObjectId inválido') from exc
+    except Exception as exc:raise HTTPException(400,'ObjectId invÃ¡lido') from exc
     return {'consultas':jsonify(list(db().consultas.find({'usuario_id':oid}).sort('fecha',-1).limit(50)))}
 
 from .academico import router as academic_router
