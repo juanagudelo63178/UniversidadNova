@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "IMG001",
+    "documento_id": "DOC001",
+    "nombre": "Evaluación y calificaciones — visual 01",
+    "tipo": "diagrama_de_flujo",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG001.png",
+    "descripcion": "Evaluación y calificaciones: diagrama de flujo con los elementos actividad, criterios, nota, revisión. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "diagrama_de_flujo",
+      "evaluación y calificaciones",
+      "actividad",
+      "criterios"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG002",
+    "documento_id": "DOC002",
+    "nombre": "Permanencia estudiantil — visual 02",
+    "tipo": "diagrama_de_flujo",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG002.png",
+    "descripcion": "Permanencia estudiantil: diagrama de flujo con los elementos seguimiento, apoyo, acompañamiento, continuidad. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "diagrama_de_flujo",
+      "permanencia estudiantil",
+      "seguimiento",
+      "apoyo"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG003",
+    "documento_id": "DOC003",
+    "nombre": "Matrícula inicial — visual 03",
+    "tipo": "diagrama_de_flujo",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG003.png",
+    "descripcion": "Matrícula inicial: diagrama de flujo con los elementos admisión, identidad, estudios previos, registro. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "diagrama_de_flujo",
+      "matrícula inicial",
+      "admisión",
+      "identidad"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG004",
+    "documento_id": "DOC004",
+    "nombre": "Derechos y deberes — visual 04",
+    "tipo": "diagrama_de_flujo",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG004.png",
+    "descripcion": "Derechos y deberes: diagrama de flujo con los elementos respeto, participación, compromisos, convivencia. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "diagrama_de_flujo",
+      "derechos y deberes",
+      "respeto",
+      "participación"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG005",
+    "documento_id": "DOC005",
+    "nombre": "Convivencia universitaria — visual 05",
+    "tipo": "diagrama_de_flujo",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG005.png",
+    "descripcion": "Convivencia universitaria: diagrama de flujo con los elementos diálogo, acuerdos, mediación, bienestar. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "diagrama_de_flujo",
+      "convivencia universitaria",
+      "diálogo",
+      "acuerdos"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG006",
+    "documento_id": "DOC006",
+    "nombre": "Evaluación y calificaciones — visual 06",
+    "tipo": "diagrama_de_flujo",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG006.png",
+    "descripcion": "Evaluación y calificaciones: diagrama de flujo con los elementos actividad, criterios, nota, revisión. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "diagrama_de_flujo",
+      "evaluación y calificaciones",
+      "actividad",
+      "criterios"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG007",
+    "documento_id": "DOC007",
+    "nombre": "Permanencia estudiantil — visual 07",
+    "tipo": "diagrama_de_flujo",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG007.png",
+    "descripcion": "Permanencia estudiantil: diagrama de flujo con los elementos alertas, tutorías, plan de apoyo, revisión. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "diagrama_de_flujo",
+      "permanencia estudiantil",
+      "alertas",
+      "tutorías"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG008",
+    "documento_id": "DOC008",
+    "nombre": "Matrícula inicial — visual 08",
+    "tipo": "diagrama_de_flujo",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG008.png",
+    "descripcion": "Matrícula inicial: diagrama de flujo con los elementos admisión, identidad, estudios previos, registro. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "diagrama_de_flujo",
+      "matrícula inicial",
+      "admisión",
+      "identidad"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG009",
+    "documento_id": "DOC009",
+    "nombre": "Derechos y deberes — visual 09",
+    "tipo": "diagrama_de_flujo",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG009.png",
+    "descripcion": "Derechos y deberes: diagrama de flujo con los elementos expresión, responsabilidad, respeto, cuidado. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "diagrama_de_flujo",
+      "derechos y deberes",
+      "expresión",
+      "responsabilidad"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG010",
+    "documento_id": "DOC010",
+    "nombre": "Convivencia universitaria — visual 10",
+    "tipo": "diagrama_de_flujo",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG010.png",
+    "descripcion": "Convivencia universitaria: diagrama de flujo con los elementos escucha, mediación, acuerdos, seguimiento. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "diagrama_de_flujo",
+      "convivencia universitaria",
+      "escucha",
+      "mediación"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG011",
+    "documento_id": "DOC011",
+    "nombre": "Evaluación y calificaciones — visual 11",
+    "tipo": "infografia",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG011.png",
+    "descripcion": "Evaluación y calificaciones: infografia con los elementos actividad, criterios, nota, revisión. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "infografia",
+      "evaluación y calificaciones",
+      "actividad",
+      "criterios"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG012",
+    "documento_id": "DOC012",
+    "nombre": "Permanencia estudiantil — visual 12",
+    "tipo": "infografia",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG012.png",
+    "descripcion": "Permanencia estudiantil: infografia con los elementos seguimiento, apoyo, acompañamiento, continuidad. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "infografia",
+      "permanencia estudiantil",
+      "seguimiento",
+      "apoyo"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG013",
+    "documento_id": "DOC013",
+    "nombre": "Matrícula inicial — visual 13",
+    "tipo": "infografia",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG013.png",
+    "descripcion": "Matrícula inicial: infografia con los elementos admisión, identidad, estudios previos, registro. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "infografia",
+      "matrícula inicial",
+      "admisión",
+      "identidad"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG014",
+    "documento_id": "DOC014",
+    "nombre": "Derechos y deberes — visual 14",
+    "tipo": "infografia",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG014.png",
+    "descripcion": "Derechos y deberes: infografia con los elementos respeto, participación, compromisos, convivencia. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "infografia",
+      "derechos y deberes",
+      "respeto",
+      "participación"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG015",
+    "documento_id": "DOC015",
+    "nombre": "Convivencia universitaria — visual 15",
+    "tipo": "infografia",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG015.png",
+    "descripcion": "Convivencia universitaria: infografia con los elementos diálogo, acuerdos, mediación, bienestar. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "infografia",
+      "convivencia universitaria",
+      "diálogo",
+      "acuerdos"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG016",
+    "documento_id": "DOC016",
+    "nombre": "Evaluación y calificaciones — visual 16",
+    "tipo": "infografia",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG016.png",
+    "descripcion": "Evaluación y calificaciones: infografia con los elementos actividad, criterios, nota, revisión. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "infografia",
+      "evaluación y calificaciones",
+      "actividad",
+      "criterios"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG017",
+    "documento_id": "DOC017",
+    "nombre": "Permanencia estudiantil — visual 17",
+    "tipo": "infografia",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG017.png",
+    "descripcion": "Permanencia estudiantil: infografia con los elementos alertas, tutorías, plan de apoyo, revisión. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "infografia",
+      "permanencia estudiantil",
+      "alertas",
+      "tutorías"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG018",
+    "documento_id": "DOC018",
+    "nombre": "Matrícula inicial — visual 18",
+    "tipo": "infografia",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG018.png",
+    "descripcion": "Matrícula inicial: infografia con los elementos admisión, identidad, estudios previos, registro. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "infografia",
+      "matrícula inicial",
+      "admisión",
+      "identidad"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG019",
+    "documento_id": "DOC019",
+    "nombre": "Derechos y deberes — visual 19",
+    "tipo": "infografia",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG019.png",
+    "descripcion": "Derechos y deberes: infografia con los elementos expresión, responsabilidad, respeto, cuidado. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "infografia",
+      "derechos y deberes",
+      "expresión",
+      "responsabilidad"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG020",
+    "documento_id": "DOC020",
+    "nombre": "Convivencia universitaria — visual 20",
+    "tipo": "infografia",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG020.png",
+    "descripcion": "Convivencia universitaria: infografia con los elementos escucha, mediación, acuerdos, seguimiento. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "infografia",
+      "convivencia universitaria",
+      "escucha",
+      "mediación"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG021",
+    "documento_id": "DOC021",
+    "nombre": "Matrícula inicial — visual 21",
+    "tipo": "esquema_academico",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG021.png",
+    "descripcion": "Matrícula inicial: esquema academico con los elementos admisión, identidad, estudios previos, registro. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "esquema_academico",
+      "matrícula inicial",
+      "admisión",
+      "identidad"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG022",
+    "documento_id": "DOC022",
+    "nombre": "Cancelación de asignaturas — visual 22",
+    "tipo": "esquema_academico",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG022.png",
+    "descripcion": "Cancelación de asignaturas: esquema academico con los elementos solicitud, asignatura, revisión, respuesta. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "esquema_academico",
+      "cancelación de asignaturas",
+      "solicitud",
+      "asignatura"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG023",
+    "documento_id": "DOC023",
+    "nombre": "Homologación académica — visual 23",
+    "tipo": "esquema_academico",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG023.png",
+    "descripcion": "Homologación académica: esquema academico con los elementos estudios previos, contenidos, créditos, decisión. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "esquema_academico",
+      "homologación académica",
+      "estudios previos",
+      "contenidos"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG024",
+    "documento_id": "DOC024",
+    "nombre": "Evaluación y calificaciones — visual 24",
+    "tipo": "esquema_academico",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG024.png",
+    "descripcion": "Evaluación y calificaciones: esquema academico con los elementos actividad, criterios, nota, revisión. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "esquema_academico",
+      "evaluación y calificaciones",
+      "actividad",
+      "criterios"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG025",
+    "documento_id": "DOC025",
+    "nombre": "Certificados académicos — visual 25",
+    "tipo": "esquema_academico",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG025.png",
+    "descripcion": "Certificados académicos: esquema academico con los elementos solicitud, identidad, verificación, emisión. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "esquema_academico",
+      "certificados académicos",
+      "solicitud",
+      "identidad"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG026",
+    "documento_id": "DOC026",
+    "nombre": "Matrícula inicial — visual 26",
+    "tipo": "esquema_academico",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG026.png",
+    "descripcion": "Matrícula inicial: esquema academico con los elementos admisión, identidad, estudios previos, registro. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "esquema_academico",
+      "matrícula inicial",
+      "admisión",
+      "identidad"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG027",
+    "documento_id": "DOC027",
+    "nombre": "Cancelación de asignaturas — visual 27",
+    "tipo": "esquema_academico",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG027.png",
+    "descripcion": "Cancelación de asignaturas: esquema academico con los elementos solicitud, asignatura, revisión, respuesta. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "esquema_academico",
+      "cancelación de asignaturas",
+      "solicitud",
+      "asignatura"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG028",
+    "documento_id": "DOC028",
+    "nombre": "Homologación académica — visual 28",
+    "tipo": "esquema_academico",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG028.png",
+    "descripcion": "Homologación académica: esquema academico con los elementos estudios previos, contenidos, créditos, decisión. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "esquema_academico",
+      "homologación académica",
+      "estudios previos",
+      "contenidos"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG029",
+    "documento_id": "DOC029",
+    "nombre": "Evaluación y calificaciones — visual 29",
+    "tipo": "esquema_academico",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG029.png",
+    "descripcion": "Evaluación y calificaciones: esquema academico con los elementos actividad, criterios, nota, revisión. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "esquema_academico",
+      "evaluación y calificaciones",
+      "actividad",
+      "criterios"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG030",
+    "documento_id": "DOC030",
+    "nombre": "Certificados académicos — visual 30",
+    "tipo": "esquema_academico",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG030.png",
+    "descripcion": "Certificados académicos: esquema academico con los elementos solicitud, identidad, verificación, emisión. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "esquema_academico",
+      "certificados académicos",
+      "solicitud",
+      "identidad"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG031",
+    "documento_id": "DOC031",
+    "nombre": "Matrícula inicial — visual 31",
+    "tipo": "mapa_conceptual",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG031.png",
+    "descripcion": "Matrícula inicial: mapa conceptual con los elementos admisión, identidad, estudios previos, registro. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "mapa_conceptual",
+      "matrícula inicial",
+      "admisión",
+      "identidad"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG032",
+    "documento_id": "DOC032",
+    "nombre": "Cancelación de asignaturas — visual 32",
+    "tipo": "mapa_conceptual",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG032.png",
+    "descripcion": "Cancelación de asignaturas: mapa conceptual con los elementos solicitud, asignatura, revisión, respuesta. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "mapa_conceptual",
+      "cancelación de asignaturas",
+      "solicitud",
+      "asignatura"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG033",
+    "documento_id": "DOC033",
+    "nombre": "Homologación académica — visual 33",
+    "tipo": "mapa_conceptual",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG033.png",
+    "descripcion": "Homologación académica: mapa conceptual con los elementos estudios previos, contenidos, créditos, decisión. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "mapa_conceptual",
+      "homologación académica",
+      "estudios previos",
+      "contenidos"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG034",
+    "documento_id": "DOC034",
+    "nombre": "Evaluación y calificaciones — visual 34",
+    "tipo": "mapa_conceptual",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG034.png",
+    "descripcion": "Evaluación y calificaciones: mapa conceptual con los elementos actividad, criterios, nota, revisión. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "mapa_conceptual",
+      "evaluación y calificaciones",
+      "actividad",
+      "criterios"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG035",
+    "documento_id": "DOC035",
+    "nombre": "Certificados académicos — visual 35",
+    "tipo": "mapa_conceptual",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG035.png",
+    "descripcion": "Certificados académicos: mapa conceptual con los elementos solicitud, identidad, verificación, emisión. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "mapa_conceptual",
+      "certificados académicos",
+      "solicitud",
+      "identidad"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG036",
+    "documento_id": "DOC036",
+    "nombre": "Matrícula inicial — visual 36",
+    "tipo": "mapa_conceptual",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG036.png",
+    "descripcion": "Matrícula inicial: mapa conceptual con los elementos admisión, identidad, estudios previos, registro. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "mapa_conceptual",
+      "matrícula inicial",
+      "admisión",
+      "identidad"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG037",
+    "documento_id": "DOC037",
+    "nombre": "Cancelación de asignaturas — visual 37",
+    "tipo": "mapa_conceptual",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG037.png",
+    "descripcion": "Cancelación de asignaturas: mapa conceptual con los elementos solicitud, asignatura, revisión, respuesta. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "mapa_conceptual",
+      "cancelación de asignaturas",
+      "solicitud",
+      "asignatura"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG038",
+    "documento_id": "DOC038",
+    "nombre": "Homologación académica — visual 38",
+    "tipo": "mapa_conceptual",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG038.png",
+    "descripcion": "Homologación académica: mapa conceptual con los elementos estudios previos, contenidos, créditos, decisión. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "mapa_conceptual",
+      "homologación académica",
+      "estudios previos",
+      "contenidos"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG039",
+    "documento_id": "DOC039",
+    "nombre": "Evaluación y calificaciones — visual 39",
+    "tipo": "mapa_conceptual",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG039.png",
+    "descripcion": "Evaluación y calificaciones: mapa conceptual con los elementos actividad, criterios, nota, revisión. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "mapa_conceptual",
+      "evaluación y calificaciones",
+      "actividad",
+      "criterios"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG040",
+    "documento_id": "DOC040",
+    "nombre": "Certificados académicos — visual 40",
+    "tipo": "mapa_conceptual",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG040.png",
+    "descripcion": "Certificados académicos: mapa conceptual con los elementos solicitud, identidad, verificación, emisión. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "mapa_conceptual",
+      "certificados académicos",
+      "solicitud",
+      "identidad"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG041",
+    "documento_id": "DOC041",
+    "nombre": "Matrícula inicial — visual 41",
+    "tipo": "tabla_visual",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG041.png",
+    "descripcion": "Matrícula inicial: tabla visual con los elementos admisión, identidad, estudios previos, registro. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "tabla_visual",
+      "matrícula inicial",
+      "admisión",
+      "identidad"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG042",
+    "documento_id": "DOC042",
+    "nombre": "Cancelación de asignaturas — visual 42",
+    "tipo": "tabla_visual",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG042.png",
+    "descripcion": "Cancelación de asignaturas: tabla visual con los elementos solicitud, asignatura, revisión, respuesta. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "tabla_visual",
+      "cancelación de asignaturas",
+      "solicitud",
+      "asignatura"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG043",
+    "documento_id": "DOC043",
+    "nombre": "Homologación académica — visual 43",
+    "tipo": "tabla_visual",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG043.png",
+    "descripcion": "Homologación académica: tabla visual con los elementos estudios previos, contenidos, créditos, decisión. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "tabla_visual",
+      "homologación académica",
+      "estudios previos",
+      "contenidos"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG044",
+    "documento_id": "DOC044",
+    "nombre": "Evaluación y calificaciones — visual 44",
+    "tipo": "tabla_visual",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG044.png",
+    "descripcion": "Evaluación y calificaciones: tabla visual con los elementos actividad, criterios, nota, revisión. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "tabla_visual",
+      "evaluación y calificaciones",
+      "actividad",
+      "criterios"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG045",
+    "documento_id": "DOC045",
+    "nombre": "Certificados académicos — visual 45",
+    "tipo": "tabla_visual",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG045.png",
+    "descripcion": "Certificados académicos: tabla visual con los elementos solicitud, identidad, verificación, emisión. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "tabla_visual",
+      "certificados académicos",
+      "solicitud",
+      "identidad"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG046",
+    "documento_id": "DOC046",
+    "nombre": "Plan curricular — visual 46",
+    "tipo": "tabla_visual",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG046.png",
+    "descripcion": "Plan curricular: tabla visual con los elementos semestre 1, asignaturas, créditos, prerrequisitos. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "tabla_visual",
+      "plan curricular",
+      "semestre 1",
+      "asignaturas"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG047",
+    "documento_id": "DOC047",
+    "nombre": "Administración — visual 47",
+    "tipo": "tabla_visual",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG047.png",
+    "descripcion": "Administración: tabla visual con los elementos organización, procesos, gestión, resultados. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "tabla_visual",
+      "administración",
+      "organización",
+      "procesos"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG048",
+    "documento_id": "DOC048",
+    "nombre": "Matemáticas — visual 48",
+    "tipo": "tabla_visual",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG048.png",
+    "descripcion": "Matemáticas: tabla visual con los elementos álgebra, cálculo, modelos, análisis. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "tabla_visual",
+      "matemáticas",
+      "álgebra",
+      "cálculo"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG049",
+    "documento_id": "DOC049",
+    "nombre": "Diseño — visual 49",
+    "tipo": "tabla_visual",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG049.png",
+    "descripcion": "Diseño: tabla visual con los elementos explorar, bocetar, prototipo, evaluar. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "tabla_visual",
+      "diseño",
+      "explorar",
+      "bocetar"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  },
+  {
+    "id": "IMG050",
+    "documento_id": "DOC050",
+    "nombre": "Ingeniería industrial — visual 50",
+    "tipo": "tabla_visual",
+    "formato": "png",
+    "ruta_archivo": "corpus/imagenes/IMG050.png",
+    "descripcion": "Ingeniería industrial: tabla visual con los elementos procesos, calidad, logística, mejora. Material original de Universidad Nova.",
+    "etiquetas": [
+      "universidad nova",
+      "tabla_visual",
+      "ingeniería industrial",
+      "procesos",
+      "calidad"
+    ],
+    "metadata": {
+      "ancho": 1200,
+      "alto": 760
+    }
+  }
+]

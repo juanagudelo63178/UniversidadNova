@@ -1,0 +1,2002 @@
+[
+  {
+    "id": "DOC001",
+    "titulo": "Reglamento de evaluación académica",
+    "tipo": "reglamentos",
+    "descripcion": "Documento ficticio de Universidad Nova sobre reglamento de evaluación académica.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Reglamento de evaluación académica. La evaluación de las asignaturas combina evidencias de aprendizaje, actividades formativas y actividades calificadas. Cada docente debe informar los criterios de evaluación y los porcentajes al iniciar el curso. La escala institucional ficticia para el prototipo es de cero a cinco. Una asignatura se aprueba con una nota definitiva igual o superior a tres coma cero. El estudiante puede solicitar revisión de una calificación a través del correo académico del docente y, si persiste una discrepancia, presentar el caso ante la coordinación del programa.\n\nPreguntas orientadoras: ¿Cuál es el propósito de reglamento de evaluación académica? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "reglamentos",
+      "etiquetas": [
+        "reglamentos",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC002",
+    "titulo": "Reglamento de permanencia estudiantil",
+    "tipo": "reglamentos",
+    "descripcion": "Documento ficticio de Universidad Nova sobre reglamento de permanencia estudiantil.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Reglamento de permanencia estudiantil. La permanencia del estudiante requiere matrícula vigente y cumplimiento de los compromisos académicos. Cuando surgen dificultades de rendimiento, el estudiante puede solicitar orientación de la coordinación del programa y de bienestar estudiantil. La universidad ofrece acompañamiento académico preventivo antes de decisiones relacionadas con continuidad o reingreso. Estas reglas pertenecen exclusivamente a la universidad ficticia del prototipo.\n\nPreguntas orientadoras: ¿Cuál es el propósito de reglamento de permanencia estudiantil? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "reglamentos",
+      "etiquetas": [
+        "reglamentos",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC003",
+    "titulo": "Matrícula y reingreso - módulo 01",
+    "tipo": "reglamentos",
+    "descripcion": "Documento ficticio de Universidad Nova sobre matrícula y reingreso - módulo 01.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Matrícula y reingreso - módulo 01. Este material académico de demostración de la Universidad Nova describe matrícula y reingreso - módulo 01. Su propósito es orientar la consulta de conocimiento del catálogo reglamentos sobre consultas y notificaciones. Para la etapa de consultas y notificaciones, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC003 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de matrícula y reingreso - módulo 01? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "reglamentos",
+      "etiquetas": [
+        "reglamentos",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC004",
+    "titulo": "Derechos y deberes - módulo 01",
+    "tipo": "reglamentos",
+    "descripcion": "Documento ficticio de Universidad Nova sobre derechos y deberes - módulo 01.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Derechos y deberes - módulo 01. Este material académico de demostración de la Universidad Nova describe derechos y deberes - módulo 01. Su propósito es orientar la consulta de conocimiento del catálogo reglamentos sobre evaluación de actividades. Para la etapa de evaluación de actividades, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC004 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de derechos y deberes - módulo 01? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "reglamentos",
+      "etiquetas": [
+        "reglamentos",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC005",
+    "titulo": "Convivencia universitaria - módulo 01",
+    "tipo": "reglamentos",
+    "descripcion": "Documento ficticio de Universidad Nova sobre convivencia universitaria - módulo 01.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Convivencia universitaria - módulo 01. Este material académico de demostración de la Universidad Nova describe convivencia universitaria - módulo 01. Su propósito es orientar la consulta de conocimiento del catálogo reglamentos sobre permanencia. Para la etapa de permanencia, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC005 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de convivencia universitaria - módulo 01? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "reglamentos",
+      "etiquetas": [
+        "reglamentos",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC006",
+    "titulo": "Evaluación académica - módulo 02",
+    "tipo": "reglamentos",
+    "descripcion": "Documento ficticio de Universidad Nova sobre evaluación académica - módulo 02.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Evaluación académica - módulo 02. Este material académico de demostración de la Universidad Nova describe evaluación académica - módulo 02. Su propósito es orientar la consulta de conocimiento del catálogo reglamentos sobre seguimiento académico. Para la etapa de seguimiento académico, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC006 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de evaluación académica - módulo 02? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "reglamentos",
+      "etiquetas": [
+        "reglamentos",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC007",
+    "titulo": "Permanencia estudiantil - módulo 02",
+    "tipo": "reglamentos",
+    "descripcion": "Documento ficticio de Universidad Nova sobre permanencia estudiantil - módulo 02.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Permanencia estudiantil - módulo 02. Este material académico de demostración de la Universidad Nova describe permanencia estudiantil - módulo 02. Su propósito es orientar la consulta de conocimiento del catálogo reglamentos sobre trámites y solicitudes. Para la etapa de trámites y solicitudes, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC007 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de permanencia estudiantil - módulo 02? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "reglamentos",
+      "etiquetas": [
+        "reglamentos",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC008",
+    "titulo": "Matrícula y reingreso - módulo 02",
+    "tipo": "reglamentos",
+    "descripcion": "Documento ficticio de Universidad Nova sobre matrícula y reingreso - módulo 02.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Matrícula y reingreso - módulo 02. Este material académico de demostración de la Universidad Nova describe matrícula y reingreso - módulo 02. Su propósito es orientar la consulta de conocimiento del catálogo reglamentos sobre registro de decisiones. Para la etapa de registro de decisiones, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC008 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de matrícula y reingreso - módulo 02? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "reglamentos",
+      "etiquetas": [
+        "reglamentos",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC009",
+    "titulo": "Derechos y deberes - módulo 02",
+    "tipo": "reglamentos",
+    "descripcion": "Documento ficticio de Universidad Nova sobre derechos y deberes - módulo 02.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Derechos y deberes - módulo 02. Este material académico de demostración de la Universidad Nova describe derechos y deberes - módulo 02. Su propósito es orientar la consulta de conocimiento del catálogo reglamentos sobre alcance institucional. Para la etapa de alcance institucional, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC009 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de derechos y deberes - módulo 02? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "reglamentos",
+      "etiquetas": [
+        "reglamentos",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC010",
+    "titulo": "Convivencia universitaria - módulo 02",
+    "tipo": "reglamentos",
+    "descripcion": "Documento ficticio de Universidad Nova sobre convivencia universitaria - módulo 02.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Convivencia universitaria - módulo 02. Este material académico de demostración de la Universidad Nova describe convivencia universitaria - módulo 02. Su propósito es orientar la consulta de conocimiento del catálogo reglamentos sobre responsabilidades. Para la etapa de responsabilidades, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC010 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de convivencia universitaria - módulo 02? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "reglamentos",
+      "etiquetas": [
+        "reglamentos",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC011",
+    "titulo": "Evaluación académica - módulo 03",
+    "tipo": "reglamentos",
+    "descripcion": "Documento ficticio de Universidad Nova sobre evaluación académica - módulo 03.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Evaluación académica - módulo 03. Este material académico de demostración de la Universidad Nova describe evaluación académica - módulo 03. Su propósito es orientar la consulta de conocimiento del catálogo reglamentos sobre consultas y notificaciones. Para la etapa de consultas y notificaciones, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC011 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de evaluación académica - módulo 03? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "reglamentos",
+      "etiquetas": [
+        "reglamentos",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC012",
+    "titulo": "Permanencia estudiantil - módulo 03",
+    "tipo": "reglamentos",
+    "descripcion": "Documento ficticio de Universidad Nova sobre permanencia estudiantil - módulo 03.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Permanencia estudiantil - módulo 03. Este material académico de demostración de la Universidad Nova describe permanencia estudiantil - módulo 03. Su propósito es orientar la consulta de conocimiento del catálogo reglamentos sobre evaluación de actividades. Para la etapa de evaluación de actividades, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC012 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de permanencia estudiantil - módulo 03? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "reglamentos",
+      "etiquetas": [
+        "reglamentos",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC013",
+    "titulo": "Matrícula y reingreso - módulo 03",
+    "tipo": "reglamentos",
+    "descripcion": "Documento ficticio de Universidad Nova sobre matrícula y reingreso - módulo 03.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Matrícula y reingreso - módulo 03. Este material académico de demostración de la Universidad Nova describe matrícula y reingreso - módulo 03. Su propósito es orientar la consulta de conocimiento del catálogo reglamentos sobre permanencia. Para la etapa de permanencia, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC013 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de matrícula y reingreso - módulo 03? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "reglamentos",
+      "etiquetas": [
+        "reglamentos",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC014",
+    "titulo": "Derechos y deberes - módulo 03",
+    "tipo": "reglamentos",
+    "descripcion": "Documento ficticio de Universidad Nova sobre derechos y deberes - módulo 03.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Derechos y deberes - módulo 03. Este material académico de demostración de la Universidad Nova describe derechos y deberes - módulo 03. Su propósito es orientar la consulta de conocimiento del catálogo reglamentos sobre seguimiento académico. Para la etapa de seguimiento académico, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC014 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de derechos y deberes - módulo 03? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "reglamentos",
+      "etiquetas": [
+        "reglamentos",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC015",
+    "titulo": "Convivencia universitaria - módulo 03",
+    "tipo": "reglamentos",
+    "descripcion": "Documento ficticio de Universidad Nova sobre convivencia universitaria - módulo 03.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Convivencia universitaria - módulo 03. Este material académico de demostración de la Universidad Nova describe convivencia universitaria - módulo 03. Su propósito es orientar la consulta de conocimiento del catálogo reglamentos sobre trámites y solicitudes. Para la etapa de trámites y solicitudes, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC015 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de convivencia universitaria - módulo 03? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "reglamentos",
+      "etiquetas": [
+        "reglamentos",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC016",
+    "titulo": "Evaluación académica - módulo 04",
+    "tipo": "reglamentos",
+    "descripcion": "Documento ficticio de Universidad Nova sobre evaluación académica - módulo 04.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Evaluación académica - módulo 04. Este material académico de demostración de la Universidad Nova describe evaluación académica - módulo 04. Su propósito es orientar la consulta de conocimiento del catálogo reglamentos sobre registro de decisiones. Para la etapa de registro de decisiones, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC016 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de evaluación académica - módulo 04? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "reglamentos",
+      "etiquetas": [
+        "reglamentos",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC017",
+    "titulo": "Permanencia estudiantil - módulo 04",
+    "tipo": "reglamentos",
+    "descripcion": "Documento ficticio de Universidad Nova sobre permanencia estudiantil - módulo 04.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Permanencia estudiantil - módulo 04. Este material académico de demostración de la Universidad Nova describe permanencia estudiantil - módulo 04. Su propósito es orientar la consulta de conocimiento del catálogo reglamentos sobre alcance institucional. Para la etapa de alcance institucional, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC017 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de permanencia estudiantil - módulo 04? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "reglamentos",
+      "etiquetas": [
+        "reglamentos",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC018",
+    "titulo": "Matrícula y reingreso - módulo 04",
+    "tipo": "reglamentos",
+    "descripcion": "Documento ficticio de Universidad Nova sobre matrícula y reingreso - módulo 04.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Matrícula y reingreso - módulo 04. Este material académico de demostración de la Universidad Nova describe matrícula y reingreso - módulo 04. Su propósito es orientar la consulta de conocimiento del catálogo reglamentos sobre responsabilidades. Para la etapa de responsabilidades, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC018 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de matrícula y reingreso - módulo 04? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "reglamentos",
+      "etiquetas": [
+        "reglamentos",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC019",
+    "titulo": "Derechos y deberes - módulo 04",
+    "tipo": "reglamentos",
+    "descripcion": "Documento ficticio de Universidad Nova sobre derechos y deberes - módulo 04.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Derechos y deberes - módulo 04. Este material académico de demostración de la Universidad Nova describe derechos y deberes - módulo 04. Su propósito es orientar la consulta de conocimiento del catálogo reglamentos sobre consultas y notificaciones. Para la etapa de consultas y notificaciones, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC019 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de derechos y deberes - módulo 04? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "reglamentos",
+      "etiquetas": [
+        "reglamentos",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC020",
+    "titulo": "Convivencia universitaria - módulo 04",
+    "tipo": "reglamentos",
+    "descripcion": "Documento ficticio de Universidad Nova sobre convivencia universitaria - módulo 04.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Convivencia universitaria - módulo 04. Este material académico de demostración de la Universidad Nova describe convivencia universitaria - módulo 04. Su propósito es orientar la consulta de conocimiento del catálogo reglamentos sobre evaluación de actividades. Para la etapa de evaluación de actividades, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC020 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de convivencia universitaria - módulo 04? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "reglamentos",
+      "etiquetas": [
+        "reglamentos",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC021",
+    "titulo": "Procedimiento de matrícula inicial",
+    "tipo": "procedimientos",
+    "descripcion": "Documento ficticio de Universidad Nova sobre procedimiento de matrícula inicial.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Procedimiento de matrícula inicial. Los aspirantes admitidos deben completar el formulario de matrícula, presentar documento de identidad, certificado de estudios previos y constancia de admisión. La oficina de registro académico valida los archivos y comunica el resultado en el portal institucional. Los plazos aplicables son los publicados en el calendario académico de cada período; este documento no establece fechas fijas.\n\nPreguntas orientadoras: ¿Cuál es el propósito de procedimiento de matrícula inicial? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "procedimientos",
+      "etiquetas": [
+        "procedimientos",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC022",
+    "titulo": "Procedimiento de cancelación de asignaturas",
+    "tipo": "procedimientos",
+    "descripcion": "Documento ficticio de Universidad Nova sobre procedimiento de cancelación de asignaturas.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Procedimiento de cancelación de asignaturas. La cancelación de una asignatura se solicita mediante el portal académico. El estudiante selecciona la materia, presenta un motivo y confirma el envío. La coordinación revisa las condiciones del calendario y responde por el mismo portal. No se garantiza aprobación automática de la solicitud.\n\nPreguntas orientadoras: ¿Cuál es el propósito de procedimiento de cancelación de asignaturas? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "procedimientos",
+      "etiquetas": [
+        "procedimientos",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC023",
+    "titulo": "Guía para homologación de asignaturas",
+    "tipo": "procedimientos",
+    "descripcion": "Documento ficticio de Universidad Nova sobre guía para homologación de asignaturas.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Guía para homologación de asignaturas. El estudiante solicita homologación mediante un formulario dirigido al programa académico. Adjunta historial de calificaciones, programa analítico de la asignatura cursada y documento de identidad. Un comité académico revisa contenidos, intensidad y créditos y registra su decisión.\n\nPreguntas orientadoras: ¿Cuál es el propósito de guía para homologación de asignaturas? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "procedimientos",
+      "etiquetas": [
+        "procedimientos",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC024",
+    "titulo": "Procedimiento de revisión de calificaciones",
+    "tipo": "procedimientos",
+    "descripcion": "Documento ficticio de Universidad Nova sobre procedimiento de revisión de calificaciones.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Procedimiento de revisión de calificaciones. La evaluación de las asignaturas combina evidencias de aprendizaje, actividades formativas y actividades calificadas. Cada docente debe informar los criterios de evaluación y los porcentajes al iniciar el curso. La escala institucional ficticia para el prototipo es de cero a cinco. Una asignatura se aprueba con una nota definitiva igual o superior a tres coma cero. El estudiante puede solicitar revisión de una calificación a través del correo académico del docente y, si persiste una discrepancia, presentar el caso ante la coordinación del programa.\n\nPreguntas orientadoras: ¿Cuál es el propósito de procedimiento de revisión de calificaciones? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "procedimientos",
+      "etiquetas": [
+        "procedimientos",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC025",
+    "titulo": "Solicitud de certificados - módulo 01",
+    "tipo": "procedimientos",
+    "descripcion": "Documento ficticio de Universidad Nova sobre solicitud de certificados - módulo 01.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Solicitud de certificados - módulo 01. Este material académico de demostración de la Universidad Nova describe solicitud de certificados - módulo 01. Su propósito es orientar la consulta de conocimiento del catálogo procedimientos sobre inicio del trámite. Para la etapa de inicio del trámite, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC025 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de solicitud de certificados - módulo 01? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "procedimientos",
+      "etiquetas": [
+        "procedimientos",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC026",
+    "titulo": "Matrícula inicial - módulo 02",
+    "tipo": "procedimientos",
+    "descripcion": "Documento ficticio de Universidad Nova sobre matrícula inicial - módulo 02.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Matrícula inicial - módulo 02. Este material académico de demostración de la Universidad Nova describe matrícula inicial - módulo 02. Su propósito es orientar la consulta de conocimiento del catálogo procedimientos sobre documentos necesarios. Para la etapa de documentos necesarios, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC026 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de matrícula inicial - módulo 02? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "procedimientos",
+      "etiquetas": [
+        "procedimientos",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC027",
+    "titulo": "Cancelación de asignaturas - módulo 02",
+    "tipo": "procedimientos",
+    "descripcion": "Documento ficticio de Universidad Nova sobre cancelación de asignaturas - módulo 02.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Cancelación de asignaturas - módulo 02. Este material académico de demostración de la Universidad Nova describe cancelación de asignaturas - módulo 02. Su propósito es orientar la consulta de conocimiento del catálogo procedimientos sobre validación. Para la etapa de validación, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC027 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de cancelación de asignaturas - módulo 02? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "procedimientos",
+      "etiquetas": [
+        "procedimientos",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC028",
+    "titulo": "Homologación - módulo 02",
+    "tipo": "procedimientos",
+    "descripcion": "Documento ficticio de Universidad Nova sobre homologación - módulo 02.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Homologación - módulo 02. Este material académico de demostración de la Universidad Nova describe homologación - módulo 02. Su propósito es orientar la consulta de conocimiento del catálogo procedimientos sobre seguimiento. Para la etapa de seguimiento, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC028 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de homologación - módulo 02? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "procedimientos",
+      "etiquetas": [
+        "procedimientos",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC029",
+    "titulo": "Revisión de calificaciones - módulo 02",
+    "tipo": "procedimientos",
+    "descripcion": "Documento ficticio de Universidad Nova sobre revisión de calificaciones - módulo 02.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Revisión de calificaciones - módulo 02. Este material académico de demostración de la Universidad Nova describe revisión de calificaciones - módulo 02. Su propósito es orientar la consulta de conocimiento del catálogo procedimientos sobre corrección de datos. Para la etapa de corrección de datos, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC029 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de revisión de calificaciones - módulo 02? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "procedimientos",
+      "etiquetas": [
+        "procedimientos",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC030",
+    "titulo": "Solicitud de certificados - módulo 02",
+    "tipo": "procedimientos",
+    "descripcion": "Documento ficticio de Universidad Nova sobre solicitud de certificados - módulo 02.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Solicitud de certificados - módulo 02. Este material académico de demostración de la Universidad Nova describe solicitud de certificados - módulo 02. Su propósito es orientar la consulta de conocimiento del catálogo procedimientos sobre cierre de solicitud. Para la etapa de cierre de solicitud, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC030 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de solicitud de certificados - módulo 02? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "procedimientos",
+      "etiquetas": [
+        "procedimientos",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC031",
+    "titulo": "Matrícula inicial - módulo 03",
+    "tipo": "procedimientos",
+    "descripcion": "Documento ficticio de Universidad Nova sobre matrícula inicial - módulo 03.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Matrícula inicial - módulo 03. Este material académico de demostración de la Universidad Nova describe matrícula inicial - módulo 03. Su propósito es orientar la consulta de conocimiento del catálogo procedimientos sobre canales de atención. Para la etapa de canales de atención, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC031 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de matrícula inicial - módulo 03? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "procedimientos",
+      "etiquetas": [
+        "procedimientos",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC032",
+    "titulo": "Cancelación de asignaturas - módulo 03",
+    "tipo": "procedimientos",
+    "descripcion": "Documento ficticio de Universidad Nova sobre cancelación de asignaturas - módulo 03.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Cancelación de asignaturas - módulo 03. Este material académico de demostración de la Universidad Nova describe cancelación de asignaturas - módulo 03. Su propósito es orientar la consulta de conocimiento del catálogo procedimientos sobre estados del proceso. Para la etapa de estados del proceso, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC032 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de cancelación de asignaturas - módulo 03? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "procedimientos",
+      "etiquetas": [
+        "procedimientos",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC033",
+    "titulo": "Homologación - módulo 03",
+    "tipo": "procedimientos",
+    "descripcion": "Documento ficticio de Universidad Nova sobre homologación - módulo 03.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Homologación - módulo 03. Este material académico de demostración de la Universidad Nova describe homologación - módulo 03. Su propósito es orientar la consulta de conocimiento del catálogo procedimientos sobre inicio del trámite. Para la etapa de inicio del trámite, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC033 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de homologación - módulo 03? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "procedimientos",
+      "etiquetas": [
+        "procedimientos",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC034",
+    "titulo": "Revisión de calificaciones - módulo 03",
+    "tipo": "procedimientos",
+    "descripcion": "Documento ficticio de Universidad Nova sobre revisión de calificaciones - módulo 03.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Revisión de calificaciones - módulo 03. Este material académico de demostración de la Universidad Nova describe revisión de calificaciones - módulo 03. Su propósito es orientar la consulta de conocimiento del catálogo procedimientos sobre documentos necesarios. Para la etapa de documentos necesarios, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC034 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de revisión de calificaciones - módulo 03? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "procedimientos",
+      "etiquetas": [
+        "procedimientos",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC035",
+    "titulo": "Solicitud de certificados - módulo 03",
+    "tipo": "procedimientos",
+    "descripcion": "Documento ficticio de Universidad Nova sobre solicitud de certificados - módulo 03.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Solicitud de certificados - módulo 03. Este material académico de demostración de la Universidad Nova describe solicitud de certificados - módulo 03. Su propósito es orientar la consulta de conocimiento del catálogo procedimientos sobre validación. Para la etapa de validación, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC035 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de solicitud de certificados - módulo 03? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "procedimientos",
+      "etiquetas": [
+        "procedimientos",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC036",
+    "titulo": "Matrícula inicial - módulo 04",
+    "tipo": "procedimientos",
+    "descripcion": "Documento ficticio de Universidad Nova sobre matrícula inicial - módulo 04.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Matrícula inicial - módulo 04. Este material académico de demostración de la Universidad Nova describe matrícula inicial - módulo 04. Su propósito es orientar la consulta de conocimiento del catálogo procedimientos sobre seguimiento. Para la etapa de seguimiento, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC036 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de matrícula inicial - módulo 04? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "procedimientos",
+      "etiquetas": [
+        "procedimientos",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC037",
+    "titulo": "Cancelación de asignaturas - módulo 04",
+    "tipo": "procedimientos",
+    "descripcion": "Documento ficticio de Universidad Nova sobre cancelación de asignaturas - módulo 04.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Cancelación de asignaturas - módulo 04. Este material académico de demostración de la Universidad Nova describe cancelación de asignaturas - módulo 04. Su propósito es orientar la consulta de conocimiento del catálogo procedimientos sobre corrección de datos. Para la etapa de corrección de datos, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC037 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de cancelación de asignaturas - módulo 04? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "procedimientos",
+      "etiquetas": [
+        "procedimientos",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC038",
+    "titulo": "Homologación - módulo 04",
+    "tipo": "procedimientos",
+    "descripcion": "Documento ficticio de Universidad Nova sobre homologación - módulo 04.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Homologación - módulo 04. Este material académico de demostración de la Universidad Nova describe homologación - módulo 04. Su propósito es orientar la consulta de conocimiento del catálogo procedimientos sobre cierre de solicitud. Para la etapa de cierre de solicitud, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC038 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de homologación - módulo 04? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "procedimientos",
+      "etiquetas": [
+        "procedimientos",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC039",
+    "titulo": "Revisión de calificaciones - módulo 04",
+    "tipo": "procedimientos",
+    "descripcion": "Documento ficticio de Universidad Nova sobre revisión de calificaciones - módulo 04.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Revisión de calificaciones - módulo 04. Este material académico de demostración de la Universidad Nova describe revisión de calificaciones - módulo 04. Su propósito es orientar la consulta de conocimiento del catálogo procedimientos sobre canales de atención. Para la etapa de canales de atención, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC039 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de revisión de calificaciones - módulo 04? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "procedimientos",
+      "etiquetas": [
+        "procedimientos",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC040",
+    "titulo": "Solicitud de certificados - módulo 04",
+    "tipo": "procedimientos",
+    "descripcion": "Documento ficticio de Universidad Nova sobre solicitud de certificados - módulo 04.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Solicitud de certificados - módulo 04. Este material académico de demostración de la Universidad Nova describe solicitud de certificados - módulo 04. Su propósito es orientar la consulta de conocimiento del catálogo procedimientos sobre estados del proceso. Para la etapa de estados del proceso, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC040 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de solicitud de certificados - módulo 04? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "procedimientos",
+      "etiquetas": [
+        "procedimientos",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC041",
+    "titulo": "Matrícula inicial - módulo 05",
+    "tipo": "procedimientos",
+    "descripcion": "Documento ficticio de Universidad Nova sobre matrícula inicial - módulo 05.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Matrícula inicial - módulo 05. Este material académico de demostración de la Universidad Nova describe matrícula inicial - módulo 05. Su propósito es orientar la consulta de conocimiento del catálogo procedimientos sobre inicio del trámite. Para la etapa de inicio del trámite, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC041 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de matrícula inicial - módulo 05? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "procedimientos",
+      "etiquetas": [
+        "procedimientos",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC042",
+    "titulo": "Cancelación de asignaturas - módulo 05",
+    "tipo": "procedimientos",
+    "descripcion": "Documento ficticio de Universidad Nova sobre cancelación de asignaturas - módulo 05.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Cancelación de asignaturas - módulo 05. Este material académico de demostración de la Universidad Nova describe cancelación de asignaturas - módulo 05. Su propósito es orientar la consulta de conocimiento del catálogo procedimientos sobre documentos necesarios. Para la etapa de documentos necesarios, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC042 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de cancelación de asignaturas - módulo 05? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "procedimientos",
+      "etiquetas": [
+        "procedimientos",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC043",
+    "titulo": "Homologación - módulo 05",
+    "tipo": "procedimientos",
+    "descripcion": "Documento ficticio de Universidad Nova sobre homologación - módulo 05.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Homologación - módulo 05. Este material académico de demostración de la Universidad Nova describe homologación - módulo 05. Su propósito es orientar la consulta de conocimiento del catálogo procedimientos sobre validación. Para la etapa de validación, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC043 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de homologación - módulo 05? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "procedimientos",
+      "etiquetas": [
+        "procedimientos",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC044",
+    "titulo": "Revisión de calificaciones - módulo 05",
+    "tipo": "procedimientos",
+    "descripcion": "Documento ficticio de Universidad Nova sobre revisión de calificaciones - módulo 05.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Revisión de calificaciones - módulo 05. Este material académico de demostración de la Universidad Nova describe revisión de calificaciones - módulo 05. Su propósito es orientar la consulta de conocimiento del catálogo procedimientos sobre seguimiento. Para la etapa de seguimiento, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC044 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de revisión de calificaciones - módulo 05? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "procedimientos",
+      "etiquetas": [
+        "procedimientos",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC045",
+    "titulo": "Solicitud de certificados - módulo 05",
+    "tipo": "procedimientos",
+    "descripcion": "Documento ficticio de Universidad Nova sobre solicitud de certificados - módulo 05.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Solicitud de certificados - módulo 05. Este material académico de demostración de la Universidad Nova describe solicitud de certificados - módulo 05. Su propósito es orientar la consulta de conocimiento del catálogo procedimientos sobre corrección de datos. Para la etapa de corrección de datos, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC045 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de solicitud de certificados - módulo 05? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "procedimientos",
+      "etiquetas": [
+        "procedimientos",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC046",
+    "titulo": "Plan de estudios de Ingeniería de Sistemas - versión 2026",
+    "tipo": "planes",
+    "descripcion": "Documento ficticio de Universidad Nova sobre plan de estudios de ingeniería de sistemas - versión 2026.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Plan de estudios de Ingeniería de Sistemas - versión 2026.\nEl programa Ingeniería de Sistemas (NOVA-P01) utiliza el plan académico versión 2026-1, organizado en 10 semestres.\nEl plan comprende 160 créditos en total.\nSemestre 1: Introducción a la Programación (NOVA-A001), 4 créditos; Matemáticas I (NOVA-A002), 4 créditos; Lectura y Escritura Académica (NOVA-A003), 4 créditos; Fundamentos de Investigación (NOVA-A004), 4 créditos.\nSemestre 2: Estadística Básica (NOVA-A005), 4 créditos; Ética Profesional (NOVA-A006), 4 créditos; Bases de Datos (NOVA-A007), 4 créditos; Redes de Datos (NOVA-A008), 4 créditos.\nSemestre 3: Sistemas Operativos (NOVA-A009), 4 créditos; Algoritmos (NOVA-A010), 4 créditos; Seguridad Informática (NOVA-A011), 4 créditos; Diseño de Software (NOVA-A012), 4 créditos.\nSemestre 4: Cálculo II (NOVA-A013), 4 créditos; Álgebra Lineal (NOVA-A014), 4 créditos; Metodología de Investigación (NOVA-A015), 4 créditos; Gestión de Proyectos (NOVA-A016), 4 créditos.\nSemestre 5: Modelado de Sistemas (NOVA-A017), 4 créditos; Comunicación Científica (NOVA-A018), 4 créditos; Análisis de Datos (NOVA-A019), 4 créditos; Trabajo de Grado (NOVA-A020), 4 créditos.\nSemestre 6: Introducción a la Programación - módulo 2 (NOVA-A021), 4 créditos; Matemáticas I - módulo 2 (NOVA-A022), 4 créditos; Lectura y Escritura Académica - módulo 2 (NOVA-A023), 4 créditos; Fundamentos de Investigación - módulo 2 (NOVA-A024), 4 créditos.\nSemestre 7: Estadística Básica - módulo 2 (NOVA-A025), 4 créditos; Ética Profesional - módulo 2 (NOVA-A026), 4 créditos; Bases de Datos - módulo 2 (NOVA-A027), 4 créditos; Redes de Datos - módulo 2 (NOVA-A028), 4 créditos.\nSemestre 8: Sistemas Operativos - módulo 2 (NOVA-A029), 4 créditos; Algoritmos - módulo 2 (NOVA-A030), 4 créditos; Seguridad Informática - módulo 2 (NOVA-A031), 4 créditos; Diseño de Software - módulo 2 (NOVA-A032), 4 créditos.\nSemestre 9: Cálculo II - módulo 2 (NOVA-A033), 4 créditos; Álgebra Lineal - módulo 2 (NOVA-A034), 4 créditos; Metodología de Investigación - módulo 2 (NOVA-A035), 4 créditos; Gestión de Proyectos - módulo 2 (NOVA-A036), 4 créditos.\nSemestre 10: Modelado de Sistemas - módulo 2 (NOVA-A037), 4 créditos; Comunicación Científica - módulo 2 (NOVA-A038), 4 créditos; Análisis de Datos - módulo 2 (NOVA-A039), 4 créditos; Trabajo de Grado - módulo 2 (NOVA-A040), 4 créditos.",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "planes",
+      "etiquetas": [
+        "planes",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC047",
+    "titulo": "Administración - módulo 01",
+    "tipo": "planes",
+    "descripcion": "Documento ficticio de Universidad Nova sobre administración - módulo 01.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Administración - módulo 01. Este material académico de demostración de la Universidad Nova describe administración - módulo 01. Su propósito es orientar la consulta de conocimiento del catálogo planes sobre rutas formativas. Para la etapa de rutas formativas, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC047 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de administración - módulo 01? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "planes",
+      "etiquetas": [
+        "planes",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC048",
+    "titulo": "Matemáticas - módulo 01",
+    "tipo": "planes",
+    "descripcion": "Documento ficticio de Universidad Nova sobre matemáticas - módulo 01.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Matemáticas - módulo 01. Este material académico de demostración de la Universidad Nova describe matemáticas - módulo 01. Su propósito es orientar la consulta de conocimiento del catálogo planes sobre revisión curricular. Para la etapa de revisión curricular, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC048 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de matemáticas - módulo 01? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "planes",
+      "etiquetas": [
+        "planes",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC049",
+    "titulo": "Diseño - módulo 01",
+    "tipo": "planes",
+    "descripcion": "Documento ficticio de Universidad Nova sobre diseño - módulo 01.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Diseño - módulo 01. Este material académico de demostración de la Universidad Nova describe diseño - módulo 01. Su propósito es orientar la consulta de conocimiento del catálogo planes sobre organización por semestres. Para la etapa de organización por semestres, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC049 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de diseño - módulo 01? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "planes",
+      "etiquetas": [
+        "planes",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC050",
+    "titulo": "Ingeniería Industrial - módulo 01",
+    "tipo": "planes",
+    "descripcion": "Documento ficticio de Universidad Nova sobre ingeniería industrial - módulo 01.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Ingeniería Industrial - módulo 01. Este material académico de demostración de la Universidad Nova describe ingeniería industrial - módulo 01. Su propósito es orientar la consulta de conocimiento del catálogo planes sobre créditos. Para la etapa de créditos, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC050 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de ingeniería industrial - módulo 01? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "planes",
+      "etiquetas": [
+        "planes",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC051",
+    "titulo": "Ingeniería de Sistemas - módulo 02",
+    "tipo": "planes",
+    "descripcion": "Documento ficticio de Universidad Nova sobre ingeniería de sistemas - módulo 02.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Ingeniería de Sistemas - módulo 02. Este material académico de demostración de la Universidad Nova describe ingeniería de sistemas - módulo 02. Su propósito es orientar la consulta de conocimiento del catálogo planes sobre asignaturas. Para la etapa de asignaturas, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC051 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de ingeniería de sistemas - módulo 02? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "planes",
+      "etiquetas": [
+        "planes",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC052",
+    "titulo": "Administración - módulo 02",
+    "tipo": "planes",
+    "descripcion": "Documento ficticio de Universidad Nova sobre administración - módulo 02.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Administración - módulo 02. Este material académico de demostración de la Universidad Nova describe administración - módulo 02. Su propósito es orientar la consulta de conocimiento del catálogo planes sobre prerrequisitos. Para la etapa de prerrequisitos, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC052 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de administración - módulo 02? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "planes",
+      "etiquetas": [
+        "planes",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC053",
+    "titulo": "Matemáticas - módulo 02",
+    "tipo": "planes",
+    "descripcion": "Documento ficticio de Universidad Nova sobre matemáticas - módulo 02.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Matemáticas - módulo 02. Este material académico de demostración de la Universidad Nova describe matemáticas - módulo 02. Su propósito es orientar la consulta de conocimiento del catálogo planes sobre actualización de versiones. Para la etapa de actualización de versiones, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC053 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de matemáticas - módulo 02? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "planes",
+      "etiquetas": [
+        "planes",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC054",
+    "titulo": "Diseño - módulo 02",
+    "tipo": "planes",
+    "descripcion": "Documento ficticio de Universidad Nova sobre diseño - módulo 02.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Diseño - módulo 02. Este material académico de demostración de la Universidad Nova describe diseño - módulo 02. Su propósito es orientar la consulta de conocimiento del catálogo planes sobre orientación del programa. Para la etapa de orientación del programa, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC054 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de diseño - módulo 02? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "planes",
+      "etiquetas": [
+        "planes",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC055",
+    "titulo": "Ingeniería Industrial - módulo 02",
+    "tipo": "planes",
+    "descripcion": "Documento ficticio de Universidad Nova sobre ingeniería industrial - módulo 02.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Ingeniería Industrial - módulo 02. Este material académico de demostración de la Universidad Nova describe ingeniería industrial - módulo 02. Su propósito es orientar la consulta de conocimiento del catálogo planes sobre rutas formativas. Para la etapa de rutas formativas, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC055 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de ingeniería industrial - módulo 02? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "planes",
+      "etiquetas": [
+        "planes",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC056",
+    "titulo": "Ingeniería de Sistemas - módulo 03",
+    "tipo": "planes",
+    "descripcion": "Documento ficticio de Universidad Nova sobre ingeniería de sistemas - módulo 03.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Ingeniería de Sistemas - módulo 03. Este material académico de demostración de la Universidad Nova describe ingeniería de sistemas - módulo 03. Su propósito es orientar la consulta de conocimiento del catálogo planes sobre revisión curricular. Para la etapa de revisión curricular, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC056 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de ingeniería de sistemas - módulo 03? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "planes",
+      "etiquetas": [
+        "planes",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC057",
+    "titulo": "Administración - módulo 03",
+    "tipo": "planes",
+    "descripcion": "Documento ficticio de Universidad Nova sobre administración - módulo 03.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Administración - módulo 03. Este material académico de demostración de la Universidad Nova describe administración - módulo 03. Su propósito es orientar la consulta de conocimiento del catálogo planes sobre organización por semestres. Para la etapa de organización por semestres, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC057 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de administración - módulo 03? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "planes",
+      "etiquetas": [
+        "planes",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC058",
+    "titulo": "Matemáticas - módulo 03",
+    "tipo": "planes",
+    "descripcion": "Documento ficticio de Universidad Nova sobre matemáticas - módulo 03.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Matemáticas - módulo 03. Este material académico de demostración de la Universidad Nova describe matemáticas - módulo 03. Su propósito es orientar la consulta de conocimiento del catálogo planes sobre créditos. Para la etapa de créditos, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC058 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de matemáticas - módulo 03? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "planes",
+      "etiquetas": [
+        "planes",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC059",
+    "titulo": "Diseño - módulo 03",
+    "tipo": "planes",
+    "descripcion": "Documento ficticio de Universidad Nova sobre diseño - módulo 03.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Diseño - módulo 03. Este material académico de demostración de la Universidad Nova describe diseño - módulo 03. Su propósito es orientar la consulta de conocimiento del catálogo planes sobre asignaturas. Para la etapa de asignaturas, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC059 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de diseño - módulo 03? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "planes",
+      "etiquetas": [
+        "planes",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC060",
+    "titulo": "Ingeniería Industrial - módulo 03",
+    "tipo": "planes",
+    "descripcion": "Documento ficticio de Universidad Nova sobre ingeniería industrial - módulo 03.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Ingeniería Industrial - módulo 03. Este material académico de demostración de la Universidad Nova describe ingeniería industrial - módulo 03. Su propósito es orientar la consulta de conocimiento del catálogo planes sobre prerrequisitos. Para la etapa de prerrequisitos, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC060 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de ingeniería industrial - módulo 03? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "planes",
+      "etiquetas": [
+        "planes",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC061",
+    "titulo": "Ingeniería de Sistemas - módulo 04",
+    "tipo": "planes",
+    "descripcion": "Documento ficticio de Universidad Nova sobre ingeniería de sistemas - módulo 04.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Ingeniería de Sistemas - módulo 04. Este material académico de demostración de la Universidad Nova describe ingeniería de sistemas - módulo 04. Su propósito es orientar la consulta de conocimiento del catálogo planes sobre actualización de versiones. Para la etapa de actualización de versiones, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC061 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de ingeniería de sistemas - módulo 04? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "planes",
+      "etiquetas": [
+        "planes",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC062",
+    "titulo": "Administración - módulo 04",
+    "tipo": "planes",
+    "descripcion": "Documento ficticio de Universidad Nova sobre administración - módulo 04.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Administración - módulo 04. Este material académico de demostración de la Universidad Nova describe administración - módulo 04. Su propósito es orientar la consulta de conocimiento del catálogo planes sobre orientación del programa. Para la etapa de orientación del programa, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC062 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de administración - módulo 04? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "planes",
+      "etiquetas": [
+        "planes",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC063",
+    "titulo": "Matemáticas - módulo 04",
+    "tipo": "planes",
+    "descripcion": "Documento ficticio de Universidad Nova sobre matemáticas - módulo 04.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Matemáticas - módulo 04. Este material académico de demostración de la Universidad Nova describe matemáticas - módulo 04. Su propósito es orientar la consulta de conocimiento del catálogo planes sobre rutas formativas. Para la etapa de rutas formativas, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC063 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de matemáticas - módulo 04? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "planes",
+      "etiquetas": [
+        "planes",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC064",
+    "titulo": "Diseño - módulo 04",
+    "tipo": "planes",
+    "descripcion": "Documento ficticio de Universidad Nova sobre diseño - módulo 04.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Diseño - módulo 04. Este material académico de demostración de la Universidad Nova describe diseño - módulo 04. Su propósito es orientar la consulta de conocimiento del catálogo planes sobre revisión curricular. Para la etapa de revisión curricular, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC064 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de diseño - módulo 04? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "planes",
+      "etiquetas": [
+        "planes",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC065",
+    "titulo": "Ingeniería Industrial - módulo 04",
+    "tipo": "planes",
+    "descripcion": "Documento ficticio de Universidad Nova sobre ingeniería industrial - módulo 04.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Ingeniería Industrial - módulo 04. Este material académico de demostración de la Universidad Nova describe ingeniería industrial - módulo 04. Su propósito es orientar la consulta de conocimiento del catálogo planes sobre organización por semestres. Para la etapa de organización por semestres, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC065 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de ingeniería industrial - módulo 04? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "planes",
+      "etiquetas": [
+        "planes",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC066",
+    "titulo": "Uso de biblioteca - módulo 01",
+    "tipo": "guias",
+    "descripcion": "Documento ficticio de Universidad Nova sobre uso de biblioteca - módulo 01.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Uso de biblioteca - módulo 01. Este material académico de demostración de la Universidad Nova describe uso de biblioteca - módulo 01. Su propósito es orientar la consulta de conocimiento del catálogo guias sobre objetivos. Para la etapa de objetivos, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC066 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de uso de biblioteca - módulo 01? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "guias",
+      "etiquetas": [
+        "guias",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC067",
+    "titulo": "Recursos virtuales - módulo 01",
+    "tipo": "guias",
+    "descripcion": "Documento ficticio de Universidad Nova sobre recursos virtuales - módulo 01.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Recursos virtuales - módulo 01. Este material académico de demostración de la Universidad Nova describe recursos virtuales - módulo 01. Su propósito es orientar la consulta de conocimiento del catálogo guias sobre pasos recomendados. Para la etapa de pasos recomendados, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC067 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de recursos virtuales - módulo 01? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "guias",
+      "etiquetas": [
+        "guias",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC068",
+    "titulo": "Laboratorios - módulo 01",
+    "tipo": "guias",
+    "descripcion": "Documento ficticio de Universidad Nova sobre laboratorios - módulo 01.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Laboratorios - módulo 01. Este material académico de demostración de la Universidad Nova describe laboratorios - módulo 01. Su propósito es orientar la consulta de conocimiento del catálogo guias sobre recursos institucionales. Para la etapa de recursos institucionales, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC068 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de laboratorios - módulo 01? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "guias",
+      "etiquetas": [
+        "guias",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC069",
+    "titulo": "Inscripción de asignaturas - módulo 01",
+    "tipo": "guias",
+    "descripcion": "Documento ficticio de Universidad Nova sobre inscripción de asignaturas - módulo 01.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Inscripción de asignaturas - módulo 01. Este material académico de demostración de la Universidad Nova describe inscripción de asignaturas - módulo 01. Su propósito es orientar la consulta de conocimiento del catálogo guias sobre seguimiento. Para la etapa de seguimiento, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC069 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de inscripción de asignaturas - módulo 01? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "guias",
+      "etiquetas": [
+        "guias",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC070",
+    "titulo": "Tutorías académicas - módulo 01",
+    "tipo": "guias",
+    "descripcion": "Documento ficticio de Universidad Nova sobre tutorías académicas - módulo 01.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Tutorías académicas - módulo 01. Este material académico de demostración de la Universidad Nova describe tutorías académicas - módulo 01. Su propósito es orientar la consulta de conocimiento del catálogo guias sobre preguntas frecuentes. Para la etapa de preguntas frecuentes, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC070 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de tutorías académicas - módulo 01? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "guias",
+      "etiquetas": [
+        "guias",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC071",
+    "titulo": "Uso de biblioteca - módulo 02",
+    "tipo": "guias",
+    "descripcion": "Documento ficticio de Universidad Nova sobre uso de biblioteca - módulo 02.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Uso de biblioteca - módulo 02. Este material académico de demostración de la Universidad Nova describe uso de biblioteca - módulo 02. Su propósito es orientar la consulta de conocimiento del catálogo guias sobre errores comunes. Para la etapa de errores comunes, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC071 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de uso de biblioteca - módulo 02? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "guias",
+      "etiquetas": [
+        "guias",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC072",
+    "titulo": "Recursos virtuales - módulo 02",
+    "tipo": "guias",
+    "descripcion": "Documento ficticio de Universidad Nova sobre recursos virtuales - módulo 02.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Recursos virtuales - módulo 02. Este material académico de demostración de la Universidad Nova describe recursos virtuales - módulo 02. Su propósito es orientar la consulta de conocimiento del catálogo guias sobre acceso al servicio. Para la etapa de acceso al servicio, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC072 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de recursos virtuales - módulo 02? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "guias",
+      "etiquetas": [
+        "guias",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC073",
+    "titulo": "Laboratorios - módulo 02",
+    "tipo": "guias",
+    "descripcion": "Documento ficticio de Universidad Nova sobre laboratorios - módulo 02.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Laboratorios - módulo 02. Este material académico de demostración de la Universidad Nova describe laboratorios - módulo 02. Su propósito es orientar la consulta de conocimiento del catálogo guias sobre preparación. Para la etapa de preparación, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC073 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de laboratorios - módulo 02? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "guias",
+      "etiquetas": [
+        "guias",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC074",
+    "titulo": "Inscripción de asignaturas - módulo 02",
+    "tipo": "guias",
+    "descripcion": "Documento ficticio de Universidad Nova sobre inscripción de asignaturas - módulo 02.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Inscripción de asignaturas - módulo 02. Este material académico de demostración de la Universidad Nova describe inscripción de asignaturas - módulo 02. Su propósito es orientar la consulta de conocimiento del catálogo guias sobre objetivos. Para la etapa de objetivos, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC074 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de inscripción de asignaturas - módulo 02? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "guias",
+      "etiquetas": [
+        "guias",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC075",
+    "titulo": "Tutorías académicas - módulo 02",
+    "tipo": "guias",
+    "descripcion": "Documento ficticio de Universidad Nova sobre tutorías académicas - módulo 02.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Tutorías académicas - módulo 02. Este material académico de demostración de la Universidad Nova describe tutorías académicas - módulo 02. Su propósito es orientar la consulta de conocimiento del catálogo guias sobre pasos recomendados. Para la etapa de pasos recomendados, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC075 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de tutorías académicas - módulo 02? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "guias",
+      "etiquetas": [
+        "guias",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC076",
+    "titulo": "Uso de biblioteca - módulo 03",
+    "tipo": "guias",
+    "descripcion": "Documento ficticio de Universidad Nova sobre uso de biblioteca - módulo 03.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Uso de biblioteca - módulo 03. Este material académico de demostración de la Universidad Nova describe uso de biblioteca - módulo 03. Su propósito es orientar la consulta de conocimiento del catálogo guias sobre recursos institucionales. Para la etapa de recursos institucionales, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC076 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de uso de biblioteca - módulo 03? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "guias",
+      "etiquetas": [
+        "guias",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC077",
+    "titulo": "Recursos virtuales - módulo 03",
+    "tipo": "guias",
+    "descripcion": "Documento ficticio de Universidad Nova sobre recursos virtuales - módulo 03.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Recursos virtuales - módulo 03. Este material académico de demostración de la Universidad Nova describe recursos virtuales - módulo 03. Su propósito es orientar la consulta de conocimiento del catálogo guias sobre seguimiento. Para la etapa de seguimiento, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC077 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de recursos virtuales - módulo 03? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "guias",
+      "etiquetas": [
+        "guias",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC078",
+    "titulo": "Laboratorios - módulo 03",
+    "tipo": "guias",
+    "descripcion": "Documento ficticio de Universidad Nova sobre laboratorios - módulo 03.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Laboratorios - módulo 03. Este material académico de demostración de la Universidad Nova describe laboratorios - módulo 03. Su propósito es orientar la consulta de conocimiento del catálogo guias sobre preguntas frecuentes. Para la etapa de preguntas frecuentes, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC078 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de laboratorios - módulo 03? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "guias",
+      "etiquetas": [
+        "guias",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC079",
+    "titulo": "Inscripción de asignaturas - módulo 03",
+    "tipo": "guias",
+    "descripcion": "Documento ficticio de Universidad Nova sobre inscripción de asignaturas - módulo 03.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Inscripción de asignaturas - módulo 03. Este material académico de demostración de la Universidad Nova describe inscripción de asignaturas - módulo 03. Su propósito es orientar la consulta de conocimiento del catálogo guias sobre errores comunes. Para la etapa de errores comunes, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC079 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de inscripción de asignaturas - módulo 03? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "guias",
+      "etiquetas": [
+        "guias",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC080",
+    "titulo": "Tutorías académicas - módulo 03",
+    "tipo": "guias",
+    "descripcion": "Documento ficticio de Universidad Nova sobre tutorías académicas - módulo 03.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Tutorías académicas - módulo 03. Este material académico de demostración de la Universidad Nova describe tutorías académicas - módulo 03. Su propósito es orientar la consulta de conocimiento del catálogo guias sobre acceso al servicio. Para la etapa de acceso al servicio, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC080 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de tutorías académicas - módulo 03? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "guias",
+      "etiquetas": [
+        "guias",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC081",
+    "titulo": "Uso de biblioteca - módulo 04",
+    "tipo": "guias",
+    "descripcion": "Documento ficticio de Universidad Nova sobre uso de biblioteca - módulo 04.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Uso de biblioteca - módulo 04. Este material académico de demostración de la Universidad Nova describe uso de biblioteca - módulo 04. Su propósito es orientar la consulta de conocimiento del catálogo guias sobre preparación. Para la etapa de preparación, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC081 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de uso de biblioteca - módulo 04? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "guias",
+      "etiquetas": [
+        "guias",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC082",
+    "titulo": "Recursos virtuales - módulo 04",
+    "tipo": "guias",
+    "descripcion": "Documento ficticio de Universidad Nova sobre recursos virtuales - módulo 04.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Recursos virtuales - módulo 04. Este material académico de demostración de la Universidad Nova describe recursos virtuales - módulo 04. Su propósito es orientar la consulta de conocimiento del catálogo guias sobre objetivos. Para la etapa de objetivos, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC082 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de recursos virtuales - módulo 04? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "guias",
+      "etiquetas": [
+        "guias",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC083",
+    "titulo": "Laboratorios - módulo 04",
+    "tipo": "guias",
+    "descripcion": "Documento ficticio de Universidad Nova sobre laboratorios - módulo 04.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Laboratorios - módulo 04. Este material académico de demostración de la Universidad Nova describe laboratorios - módulo 04. Su propósito es orientar la consulta de conocimiento del catálogo guias sobre pasos recomendados. Para la etapa de pasos recomendados, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC083 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de laboratorios - módulo 04? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "guias",
+      "etiquetas": [
+        "guias",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC084",
+    "titulo": "Inscripción de asignaturas - módulo 04",
+    "tipo": "guias",
+    "descripcion": "Documento ficticio de Universidad Nova sobre inscripción de asignaturas - módulo 04.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Inscripción de asignaturas - módulo 04. Este material académico de demostración de la Universidad Nova describe inscripción de asignaturas - módulo 04. Su propósito es orientar la consulta de conocimiento del catálogo guias sobre recursos institucionales. Para la etapa de recursos institucionales, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC084 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de inscripción de asignaturas - módulo 04? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "guias",
+      "etiquetas": [
+        "guias",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC085",
+    "titulo": "Tutorías académicas - módulo 04",
+    "tipo": "guias",
+    "descripcion": "Documento ficticio de Universidad Nova sobre tutorías académicas - módulo 04.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Tutorías académicas - módulo 04. Este material académico de demostración de la Universidad Nova describe tutorías académicas - módulo 04. Su propósito es orientar la consulta de conocimiento del catálogo guias sobre seguimiento. Para la etapa de seguimiento, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC085 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de tutorías académicas - módulo 04? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "guias",
+      "etiquetas": [
+        "guias",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC086",
+    "titulo": "Guía de bienestar universitario",
+    "tipo": "servicios",
+    "descripcion": "Documento ficticio de Universidad Nova sobre guía de bienestar universitario.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Guía de bienestar universitario. Bienestar universitario ofrece orientación académica, acompañamiento psicológico, actividades culturales y recreativas y asesoría sobre acceso a apoyos institucionales. El estudiante solicita atención usando los canales institucionales publicados por la universidad ficticia.\n\nPreguntas orientadoras: ¿Cuál es el propósito de guía de bienestar universitario? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "servicios",
+      "etiquetas": [
+        "servicios",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC087",
+    "titulo": "Orientación estudiantil - módulo 01",
+    "tipo": "servicios",
+    "descripcion": "Documento ficticio de Universidad Nova sobre orientación estudiantil - módulo 01.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Orientación estudiantil - módulo 01. Este material académico de demostración de la Universidad Nova describe orientación estudiantil - módulo 01. Su propósito es orientar la consulta de conocimiento del catálogo servicios sobre seguimiento. Para la etapa de seguimiento, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC087 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de orientación estudiantil - módulo 01? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "servicios",
+      "etiquetas": [
+        "servicios",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC088",
+    "titulo": "Movilidad académica - módulo 01",
+    "tipo": "servicios",
+    "descripcion": "Documento ficticio de Universidad Nova sobre movilidad académica - módulo 01.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Movilidad académica - módulo 01. Este material académico de demostración de la Universidad Nova describe movilidad académica - módulo 01. Su propósito es orientar la consulta de conocimiento del catálogo servicios sobre medios de contacto. Para la etapa de medios de contacto, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC088 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de movilidad académica - módulo 01? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "servicios",
+      "etiquetas": [
+        "servicios",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC089",
+    "titulo": "Apoyo tecnológico - módulo 01",
+    "tipo": "servicios",
+    "descripcion": "Documento ficticio de Universidad Nova sobre apoyo tecnológico - módulo 01.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Apoyo tecnológico - módulo 01. Este material académico de demostración de la Universidad Nova describe apoyo tecnológico - módulo 01. Su propósito es orientar la consulta de conocimiento del catálogo servicios sobre descripción. Para la etapa de descripción, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC089 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de apoyo tecnológico - módulo 01? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "servicios",
+      "etiquetas": [
+        "servicios",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC090",
+    "titulo": "Actividades culturales - módulo 01",
+    "tipo": "servicios",
+    "descripcion": "Documento ficticio de Universidad Nova sobre actividades culturales - módulo 01.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Actividades culturales - módulo 01. Este material académico de demostración de la Universidad Nova describe actividades culturales - módulo 01. Su propósito es orientar la consulta de conocimiento del catálogo servicios sobre beneficiarios. Para la etapa de beneficiarios, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC090 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de actividades culturales - módulo 01? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "servicios",
+      "etiquetas": [
+        "servicios",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC091",
+    "titulo": "Bienestar universitario - módulo 02",
+    "tipo": "servicios",
+    "descripcion": "Documento ficticio de Universidad Nova sobre bienestar universitario - módulo 02.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Bienestar universitario - módulo 02. Este material académico de demostración de la Universidad Nova describe bienestar universitario - módulo 02. Su propósito es orientar la consulta de conocimiento del catálogo servicios sobre solicitud de atención. Para la etapa de solicitud de atención, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC091 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de bienestar universitario - módulo 02? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "servicios",
+      "etiquetas": [
+        "servicios",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC092",
+    "titulo": "Orientación estudiantil - módulo 02",
+    "tipo": "servicios",
+    "descripcion": "Documento ficticio de Universidad Nova sobre orientación estudiantil - módulo 02.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Orientación estudiantil - módulo 02. Este material académico de demostración de la Universidad Nova describe orientación estudiantil - módulo 02. Su propósito es orientar la consulta de conocimiento del catálogo servicios sobre disponibilidad. Para la etapa de disponibilidad, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC092 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de orientación estudiantil - módulo 02? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "servicios",
+      "etiquetas": [
+        "servicios",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC093",
+    "titulo": "Movilidad académica - módulo 02",
+    "tipo": "servicios",
+    "descripcion": "Documento ficticio de Universidad Nova sobre movilidad académica - módulo 02.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Movilidad académica - módulo 02. Este material académico de demostración de la Universidad Nova describe movilidad académica - módulo 02. Su propósito es orientar la consulta de conocimiento del catálogo servicios sobre orientación. Para la etapa de orientación, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC093 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de movilidad académica - módulo 02? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "servicios",
+      "etiquetas": [
+        "servicios",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC094",
+    "titulo": "Apoyo tecnológico - módulo 02",
+    "tipo": "servicios",
+    "descripcion": "Documento ficticio de Universidad Nova sobre apoyo tecnológico - módulo 02.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Apoyo tecnológico - módulo 02. Este material académico de demostración de la Universidad Nova describe apoyo tecnológico - módulo 02. Su propósito es orientar la consulta de conocimiento del catálogo servicios sobre acompañamiento. Para la etapa de acompañamiento, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC094 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de apoyo tecnológico - módulo 02? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "servicios",
+      "etiquetas": [
+        "servicios",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC095",
+    "titulo": "Actividades culturales - módulo 02",
+    "tipo": "servicios",
+    "descripcion": "Documento ficticio de Universidad Nova sobre actividades culturales - módulo 02.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Actividades culturales - módulo 02. Este material académico de demostración de la Universidad Nova describe actividades culturales - módulo 02. Su propósito es orientar la consulta de conocimiento del catálogo servicios sobre seguimiento. Para la etapa de seguimiento, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC095 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de actividades culturales - módulo 02? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "servicios",
+      "etiquetas": [
+        "servicios",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC096",
+    "titulo": "Bienestar universitario - módulo 03",
+    "tipo": "servicios",
+    "descripcion": "Documento ficticio de Universidad Nova sobre bienestar universitario - módulo 03.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Bienestar universitario - módulo 03. Este material académico de demostración de la Universidad Nova describe bienestar universitario - módulo 03. Su propósito es orientar la consulta de conocimiento del catálogo servicios sobre medios de contacto. Para la etapa de medios de contacto, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC096 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de bienestar universitario - módulo 03? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "servicios",
+      "etiquetas": [
+        "servicios",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC097",
+    "titulo": "Orientación estudiantil - módulo 03",
+    "tipo": "servicios",
+    "descripcion": "Documento ficticio de Universidad Nova sobre orientación estudiantil - módulo 03.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Orientación estudiantil - módulo 03. Este material académico de demostración de la Universidad Nova describe orientación estudiantil - módulo 03. Su propósito es orientar la consulta de conocimiento del catálogo servicios sobre descripción. Para la etapa de descripción, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC097 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de orientación estudiantil - módulo 03? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "servicios",
+      "etiquetas": [
+        "servicios",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC098",
+    "titulo": "Movilidad académica - módulo 03",
+    "tipo": "servicios",
+    "descripcion": "Documento ficticio de Universidad Nova sobre movilidad académica - módulo 03.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Movilidad académica - módulo 03. Este material académico de demostración de la Universidad Nova describe movilidad académica - módulo 03. Su propósito es orientar la consulta de conocimiento del catálogo servicios sobre beneficiarios. Para la etapa de beneficiarios, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC098 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de movilidad académica - módulo 03? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "servicios",
+      "etiquetas": [
+        "servicios",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC099",
+    "titulo": "Apoyo tecnológico - módulo 03",
+    "tipo": "servicios",
+    "descripcion": "Documento ficticio de Universidad Nova sobre apoyo tecnológico - módulo 03.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Apoyo tecnológico - módulo 03. Este material académico de demostración de la Universidad Nova describe apoyo tecnológico - módulo 03. Su propósito es orientar la consulta de conocimiento del catálogo servicios sobre solicitud de atención. Para la etapa de solicitud de atención, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC099 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de apoyo tecnológico - módulo 03? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "servicios",
+      "etiquetas": [
+        "servicios",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  },
+  {
+    "id": "DOC100",
+    "titulo": "Actividades culturales - módulo 03",
+    "tipo": "servicios",
+    "descripcion": "Documento ficticio de Universidad Nova sobre actividades culturales - módulo 03.",
+    "fecha_publicacion": "2026-03-01T00:00:00+00:00",
+    "idioma": "es",
+    "fuente": "Equipo Universidad Nova - corpus ficticio original",
+    "contenido_texto": "Actividades culturales - módulo 03. Este material académico de demostración de la Universidad Nova describe actividades culturales - módulo 03. Su propósito es orientar la consulta de conocimiento del catálogo servicios sobre disponibilidad. Para la etapa de disponibilidad, el usuario identifica el programa académico relacionado, verifica la versión del documento y revisa el canal oficial descrito por cada dependencia. La información se debe contrastar con el calendario académico, el catálogo de asignaturas y los procedimientos vigentes de la universidad ficticia. Las solicitudes se documentan con un identificador, un estado y una respuesta para facilitar el seguimiento. El documento DOC100 sirve como unidad independiente de recuperación semántica y de búsqueda textual. No debe interpretarse como normativa de una universidad real.\n\nPreguntas orientadoras: ¿Cuál es el propósito de actividades culturales - módulo 03? ¿Qué datos debe consultar el estudiante? ¿Cómo se registra y verifica una solicitud?",
+    "metadata": {
+      "autor": "Equipo Universidad Nova",
+      "version": "1.0",
+      "categoria": "servicios",
+      "etiquetas": [
+        "servicios",
+        "universidad nova",
+        "material ficticio"
+      ]
+    }
+  }
+]

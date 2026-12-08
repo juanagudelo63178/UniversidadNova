@@ -1,0 +1,25 @@
+# Credenciales
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Configuración local
+.vscode/
+.idea/
+
+# Respaldos y temporales
+data/backups/
+data/backup_*.json
+estructura_proyecto.txt
+*.log
+
+# Sistema
+Thumbs.db
+.DS_Store
